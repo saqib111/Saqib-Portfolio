@@ -1,16 +1,81 @@
-# React + Vite
+# 🚀 Saqib Sajjad — Senior Web Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, high-performance personal portfolio website showcasing my experience, projects, and technical expertise as a **Senior Web Developer** specializing in **Laravel**, **React.js**, and **Tailwind CSS**.
 
-Currently, two official plugins are available:
+This portfolio is designed with a strong focus on scalability, clean architecture, performance, and user experience — reflecting real-world enterprise and SaaS development standards.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+🌐 Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🔗 Live Portfolio: (https://saqib-sajjad-portfolio.netlify.app/)
 
-## Expanding the ESLint configuration
+## ✨ Highlights
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+- ⚡ Modern, responsive UI built with **React.js**
+- 🎨 Clean, scalable styling using **Tailwind CSS**
+- 🧠 Senior-level content focused on real-world engineering impact
+- 🖥️ Fully responsive across desktop, tablet, and mobile
+- 🔥 Smooth animations and interactive UI elements
+- 📈 Enterprise-grade project and experience presentation
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- React.js
+- Tailwind CSS
+- JavaScript (ES6+)
+- HTML5 / CSS3
+
+### Backend Expertise (Showcased)
+- Laravel
+- RESTful API Development
+- Authentication & Authorization
+- Database Design & Optimization
+- Scalable System Architecture
+
+### Tools & Workflow
+- Git & GitHub
+- Figma (UI/UX Design)
+- Performance Optimization
+- Responsive & Accessibility-First Development
+
+---
+
+## 📂 Project Structure
+
+src/
+├── assets/ # Images and static assets
+├── components/ # Reusable UI components
+├── pages/ # Page-level components
+├── styles/ # Global styles (Tailwind CSS)
+└── App.jsx # Main application entry point
+
+## 🧑‍💻 About Me
+
+I’m **Saqib Sajjad**, a **Senior Web Developer** with years of experience building secure, scalable, and user-focused web applications.
+
+I specialize in:
+- **Laravel** for backend systems, APIs, and business logic
+- **React.js** for fast, dynamic, and maintainable frontends
+- **Tailwind CSS** for clean, responsive, and consistent UI design
+
+My approach emphasizes clean code, performance optimization, scalability, and delivering digital products that align business goals with exceptional user experience.
+
+---
+
+## 💼 Professional Experience
+
+This portfolio highlights work on:
+
+- Enterprise HR management platforms
+- Time & attendance systems
+- AI-powered workflow automation tools
+- Secure file-sharing applications
+- Modern SaaS and internal business systems
+
+Each project reflects real-world problem solving, production-ready engineering, and long-term maintainability.
